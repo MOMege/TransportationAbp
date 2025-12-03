@@ -1,0 +1,35 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TransportationAbp.Application.Contracts/TransportationAbp.Application.Contracts.csproj" />
+    <Project Path="src/TransportationAbp.Application/TransportationAbp.Application.csproj" />
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <Project Path="src/TransportationAbp.DbMigrator/TransportationAbp.DbMigrator.csproj" />
+    <Project Path="src/TransportationAbp.Domain.Shared/TransportationAbp.Domain.Shared.csproj" />
+    <Project Path="src/TransportationAbp.Domain/TransportationAbp.Domain.csproj" />
+    <Project Path="src/TransportationAbp.EntityFrameworkCore/TransportationAbp.EntityFrameworkCore.csproj" />
+    <Project Path="src/TransportationAbp.HttpApi.Client/TransportationAbp.HttpApi.Client.csproj" />
+    
+    <Project Path="src/TransportationAbp.HttpApi.Host/TransportationAbp.HttpApi.Host.csproj" />
+    <Project Path="src/TransportationAbp.HttpApi/TransportationAbp.HttpApi.csproj" />
+    
+    
+    
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/TransportationAbp.Application.Tests/TransportationAbp.Application.Tests.csproj" />
+    <Project Path="test/TransportationAbp.Domain.Tests/TransportationAbp.Domain.Tests.csproj" />
+    <Project Path="test/TransportationAbp.EntityFrameworkCore.Tests/TransportationAbp.EntityFrameworkCore.Tests.csproj" />
+    <Project Path="test/TransportationAbp.HttpApi.Client.ConsoleTestApp/TransportationAbp.HttpApi.Client.ConsoleTestApp.csproj" />
+    
+    <Project Path="test/TransportationAbp.TestBase/TransportationAbp.TestBase.csproj" />
+    
+  </Folder>
+</Solution>
